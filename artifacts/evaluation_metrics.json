@@ -1,0 +1,320 @@
+{
+  "metadata": {
+    "n_series": 500,
+    "train_shape": [
+      31000,
+      47
+    ],
+    "eval_shape": [
+      3500,
+      51
+    ],
+    "run_timestamp": "2026-09-20 01:00:40",
+    "execution_duration_sec": 1.57
+  },
+  "diurnal_profile": [
+    0.029998628258492005,
+    0.05706532338258573,
+    0.08381209157272693,
+    0.09454498282254692,
+    0.09224852099530961,
+    0.07083094666379615,
+    0.05775776797934803,
+    0.053002689577528954,
+    0.061005245486949154,
+    0.07894744915243158,
+    0.0895751589445169,
+    0.07642747672750405,
+    0.05463738473317691,
+    0.0407976961754759,
+    0.034560873987796815,
+    0.024787763539814257
+  ],
+  "stockout_stats": {
+    "total_store_product_days": 45000,
+    "stockout_days_count": 20453,
+    "stockout_incidence_pct": 45.45,
+    "severe_stockouts_count": 8079,
+    "severe_stockouts_pct": 17.95,
+    "avg_daily_stockout_hours": 3.2
+  },
+  "recovery_summary": {
+    "total_observed_sales_units": 45315.72,
+    "total_recovered_demand_units": 56571.04,
+    "total_lost_sales_units": 11255.32,
+    "demand_undercount_pct": 19.9,
+    "mean_daily_observed_sales": 1.01,
+    "mean_daily_recovered_demand": 1.26
+  },
+  "evaluation_metrics": [
+    {
+      "Cohort": "In-Stock True Demand (stockout=0)",
+      "Model": "Seasonal_Naive",
+      "WAPE": 0.3933,
+      "Bias (WPE)": 0.0113,
+      "MAE": 0.484,
+      "RMSE": 0.7838,
+      "Sample Count": 1992
+    },
+    {
+      "Cohort": "In-Stock True Demand (stockout=0)",
+      "Model": "Censored_HistGBM",
+      "WAPE": 0.3379,
+      "Bias (WPE)": -0.0359,
+      "MAE": 0.4158,
+      "RMSE": 0.7302,
+      "Sample Count": 1992
+    },
+    {
+      "Cohort": "In-Stock True Demand (stockout=0)",
+      "Model": "Stockout_Aware_HistGBM",
+      "WAPE": 0.3445,
+      "Bias (WPE)": 0.0982,
+      "MAE": 0.4239,
+      "RMSE": 0.6666,
+      "Sample Count": 1992
+    },
+    {
+      "Cohort": "In-Stock True Demand (stockout=0)",
+      "Model": "Ridge_Recovered",
+      "WAPE": 0.3564,
+      "Bias (WPE)": 0.1098,
+      "MAE": 0.4387,
+      "RMSE": 0.6812,
+      "Sample Count": 1992
+    },
+    {
+      "Cohort": "High Velocity (PSD >= 1.0, stockout=0)",
+      "Model": "Seasonal_Naive",
+      "WAPE": 0.3164,
+      "Bias (WPE)": -0.0638,
+      "MAE": 0.793,
+      "RMSE": 1.1733,
+      "Sample Count": 669
+    },
+    {
+      "Cohort": "High Velocity (PSD >= 1.0, stockout=0)",
+      "Model": "Censored_HistGBM",
+      "WAPE": 0.2864,
+      "Bias (WPE)": -0.1245,
+      "MAE": 0.7179,
+      "RMSE": 1.1532,
+      "Sample Count": 669
+    },
+    {
+      "Cohort": "High Velocity (PSD >= 1.0, stockout=0)",
+      "Model": "Stockout_Aware_HistGBM",
+      "WAPE": 0.2597,
+      "Bias (WPE)": -0.0233,
+      "MAE": 0.6509,
+      "RMSE": 1.0002,
+      "Sample Count": 669
+    },
+    {
+      "Cohort": "High Velocity (PSD >= 1.0, stockout=0)",
+      "Model": "Ridge_Recovered",
+      "WAPE": 0.2572,
+      "Bias (WPE)": -0.0238,
+      "MAE": 0.6445,
+      "RMSE": 0.9967,
+      "Sample Count": 669
+    },
+    {
+      "Cohort": "Low Velocity (PSD < 1.0, stockout=0)",
+      "Model": "Seasonal_Naive",
+      "WAPE": 0.5598,
+      "Bias (WPE)": 0.1738,
+      "MAE": 0.3278,
+      "RMSE": 0.4784,
+      "Sample Count": 1323
+    },
+    {
+      "Cohort": "Low Velocity (PSD < 1.0, stockout=0)",
+      "Model": "Censored_HistGBM",
+      "WAPE": 0.4493,
+      "Bias (WPE)": 0.1561,
+      "MAE": 0.2631,
+      "RMSE": 0.3611,
+      "Sample Count": 1323
+    },
+    {
+      "Cohort": "Low Velocity (PSD < 1.0, stockout=0)",
+      "Model": "Stockout_Aware_HistGBM",
+      "WAPE": 0.5279,
+      "Bias (WPE)": 0.3611,
+      "MAE": 0.3091,
+      "RMSE": 0.4039,
+      "Sample Count": 1323
+    },
+    {
+      "Cohort": "Low Velocity (PSD < 1.0, stockout=0)",
+      "Model": "Ridge_Recovered",
+      "WAPE": 0.5714,
+      "Bias (WPE)": 0.399,
+      "MAE": 0.3346,
+      "RMSE": 0.4431,
+      "Sample Count": 1323
+    },
+    {
+      "Cohort": "All Evaluation Records",
+      "Model": "Seasonal_Naive",
+      "WAPE": 0.4056,
+      "Bias (WPE)": 0.0045,
+      "MAE": 0.4831,
+      "RMSE": 0.7765,
+      "Sample Count": 3500
+    },
+    {
+      "Cohort": "All Evaluation Records",
+      "Model": "Censored_HistGBM",
+      "WAPE": 0.3507,
+      "Bias (WPE)": -0.0252,
+      "MAE": 0.4177,
+      "RMSE": 0.6894,
+      "Sample Count": 3500
+    },
+    {
+      "Cohort": "All Evaluation Records",
+      "Model": "Stockout_Aware_HistGBM",
+      "WAPE": 0.3628,
+      "Bias (WPE)": 0.1309,
+      "MAE": 0.432,
+      "RMSE": 0.6608,
+      "Sample Count": 3500
+    },
+    {
+      "Cohort": "All Evaluation Records",
+      "Model": "Ridge_Recovered",
+      "WAPE": 0.3752,
+      "Bias (WPE)": 0.1461,
+      "MAE": 0.4468,
+      "RMSE": 0.6782,
+      "Sample Count": 3500
+    }
+  ],
+  "financial_roi": {
+    "evaluation_cohort_items": 1992,
+    "total_actual_demand_units": 2451.44,
+    "censored_under_forecast_units": 458.12,
+    "stockout_aware_under_forecast_units": 301.85,
+    "lost_sales_units_prevented": 156.26,
+    "under_forecast_reduction_pct": 34.11,
+    "lost_margin_censored_dollars": 721.53,
+    "lost_margin_aware_dollars": 475.42,
+    "gross_margin_recovered_dollars": 246.11,
+    "holding_spoilage_cost_delta_dollars": 40.33,
+    "net_annualized_roi_value": 205.79,
+    "assumptions": {
+      "unit_price": 4.5,
+      "gross_margin_pct": 35.0,
+      "holding_cost_rate_pct": 8.0
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "demand_roll_mean_14",
+      "importance_mean": 0.3404553666358254,
+      "importance_std": 0.011860827469017605
+    },
+    {
+      "feature": "demand_roll_mean_7",
+      "importance_mean": 0.13489728572554036,
+      "importance_std": 0.005751699650530712
+    },
+    {
+      "feature": "demand_lag_7",
+      "importance_mean": 0.08084343112936827,
+      "importance_std": 0.003952996636216753
+    },
+    {
+      "feature": "demand_lag_28",
+      "importance_mean": 0.042768832593941576,
+      "importance_std": 0.0022660182826186722
+    },
+    {
+      "feature": "demand_lag_21",
+      "importance_mean": 0.02586488802015994,
+      "importance_std": 0.0013188337360554474
+    },
+    {
+      "feature": "discount",
+      "importance_mean": 0.021563068128262874,
+      "importance_std": 0.0020369804927320508
+    },
+    {
+      "feature": "demand_lag_14",
+      "importance_mean": 0.016401251060334188,
+      "importance_std": 0.0006572280309515989
+    },
+    {
+      "feature": "demand_lag_8",
+      "importance_mean": 0.015950458867408247,
+      "importance_std": 0.0006223851034625813
+    },
+    {
+      "feature": "day_of_week",
+      "importance_mean": 0.015169341624456534,
+      "importance_std": 0.0016233127673749522
+    },
+    {
+      "feature": "holiday_flag",
+      "importance_mean": 0.008622025214306639,
+      "importance_std": 0.0031487590386850804
+    },
+    {
+      "feature": "demand_lag_9",
+      "importance_mean": 0.0041824890115148335,
+      "importance_std": 0.0002544921927949136
+    },
+    {
+      "feature": "first_category_id",
+      "importance_mean": 0.003640237842675265,
+      "importance_std": 0.0012383171029944579
+    },
+    {
+      "feature": "demand_roll_std_7",
+      "importance_mean": 0.0018190401537694135,
+      "importance_std": 0.00016461051167280608
+    },
+    {
+      "feature": "activity_flag",
+      "importance_mean": 0.0007599273334049528,
+      "importance_std": 9.099074714507679e-05
+    },
+    {
+      "feature": "is_weekend",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "month",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "avg_temperature",
+      "importance_mean": -3.2600535234017514e-05,
+      "importance_std": 0.00010238152514084924
+    },
+    {
+      "feature": "precpt",
+      "importance_mean": -0.0006375821462901055,
+      "importance_std": 0.0005573209793306556
+    },
+    {
+      "feature": "avg_wind_level",
+      "importance_mean": -0.0006703052412918353,
+      "importance_std": 0.0009540201696443928
+    },
+    {
+      "feature": "avg_humidity",
+      "importance_mean": -0.003373279858634226,
+      "importance_std": 0.003024805251569048
+    },
+    {
+      "feature": "day_of_month",
+      "importance_mean": -0.004508858417366213,
+      "importance_std": 0.0016943142204045999
+    }
+  ]
+}
