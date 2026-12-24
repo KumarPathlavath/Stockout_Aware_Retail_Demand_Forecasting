@@ -2,6 +2,8 @@
 ### End-to-End Latent Demand Recovery, Time-Series Machine Learning, and Inventory Planning
 *Built with Python, Scikit-Learn, Pandas, DuckDB, Plotly, and Streamlit using the real-world **FreshRetailNet-50K** dataset.*
 
+> **Dashboard scope:** The redesigned dashboard has five views: Overview, Forecast, Models, Insights and Planner. The checked-in artifacts use the 500-series sample; the local 50,000-series full-run results are not included.
+
 ---
 
 ## 📌 Problem Overview

@@ -96,6 +96,59 @@ st.markdown("""
         padding: 10px 18px;
         font-weight: 600;
     }
+/* Editorial retail intelligence interface */
+[data-testid="stAppViewContainer"] { background: #f4f3f7; color: #19191f; }
+[data-testid="stHeader"] { background: #f4f3f7; }
+[data-testid="stSidebar"] { background: #eeedf2; border-right: 1px solid #e2e0e7; }
+[data-testid="stSidebar"] p { color: #514e59; }
+.block-container { max-width: 1440px; padding-top: 2rem; padding-bottom: 4rem; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif !important; font-weight: 400 !important; letter-spacing: -0.025em; color: #17171d; }
+h1 { font-size: clamp(2.35rem, 4vw, 3.65rem) !important; line-height: 1.08 !important; }
+h2 { font-size: 2rem !important; }
+.portal-hero { background: linear-gradient(125deg, #f1eae4, #fff 52%, #e8e8ee); border: 1px solid #e6e3e6; border-radius: 26px; padding: 30px 34px; margin-bottom: 22px; }
+.portal-hero h1 { margin: 8px 0 12px; padding: 0; }
+.portal-hero p { color: #66616e; max-width: 700px; margin: 0; line-height: 1.6; }
+.portal-eyebrow { color: #8a5d43; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+.stTabs [data-baseweb="tab-list"] { background: #e9e8ee; border-radius: 999px; padding: 5px; gap: 3px; }
+.stTabs [data-baseweb="tab"] { border-radius: 999px; padding: 9px 15px; color: #55525e; transition: background 180ms ease, color 180ms ease; }
+.stTabs [data-baseweb="tab"][aria-selected="true"] { background: #19191f; color: white; }
+.stTabs [data-baseweb="tab"][aria-selected="true"] p { color: white; }
+.stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] { display: none; }
+.metric-card, [data-testid="stMetric"] { background: #fff; border: 1px solid #e4e2e8; border-radius: 18px; padding: 20px; box-shadow: 0 3px 14px rgba(29,24,36,.05); color: #19191f; }
+.metric-label { color: #8a5d43; font-size: .68rem; letter-spacing: .1em; font-weight: 700; }
+.metric-value { color: #19191f; font-family: Georgia, serif; font-weight: 400; font-size: 2rem; }
+.delta-positive { color: #27845e; } .delta-warning { color: #966626; } .delta-danger { color: #b44a48; }
+.sku-badge-card { background: #fff; border: 1px solid #e4e2e8; border-radius: 18px; box-shadow: 0 3px 14px rgba(29,24,36,.05); }
+.sku-badge-card div { color: #575360 !important; line-height: 1.6; }
+.sku-badge-card div:first-child { color: #8a5d43 !important; letter-spacing: .06em; text-transform: uppercase; }
+.pipeline-step { background: #fff; color: #292630; border: 1px solid #e4e2e8; border-left: 3px solid #9b765f; border-radius: 14px; }
+[data-testid="stPlotlyChart"] { background: #fff; border: 1px solid #e4e2e8; border-radius: 18px; padding: 12px; }
+[data-baseweb="select"] > div { background: #fff; border-radius: 12px; border-color: #dedce3; }
+.stButton button { border-radius: 999px; transition: transform 180ms ease, box-shadow 180ms ease; }
+.stButton button:hover { transform: translateY(-2px); box-shadow: 0 5px 14px rgba(29,24,36,.1); }
+@media (prefers-reduced-motion: reduce) { .stButton button, .stTabs [data-baseweb="tab"] { transition: none; } .stButton button:hover { transform: none; } }
+[role="tablist"] { background:#e9e8ee !important; border-radius:999px; padding:5px; gap:3px; }
+button[role="tab"] { border:0 !important; border-radius:999px !important; padding:9px 16px !important; color:#55525e !important; transition:background 180ms ease, color 180ms ease; }
+button[role="tab"][aria-selected="true"] { background:#19191f !important; color:#fff !important; }
+button[role="tab"][aria-selected="true"] p { color:#fff !important; }
+[data-baseweb="tab-highlight"], [data-baseweb="tab-border"] { display:none !important; }
+.metric-card { min-height:150px; display:flex; flex-direction:column; justify-content:space-between; transition:transform 180ms ease, box-shadow 180ms ease; }
+.metric-card:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(29,24,36,.09); }
+@keyframes portal-rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+.portal-hero, .metric-card { animation:portal-rise 400ms ease both; }
+@media (prefers-reduced-motion: reduce) { .portal-hero, .metric-card { animation:none; transition:none; } .metric-card:hover { transform:none; } }
+[role="tablist"] { gap:8px !important; padding:6px !important; background:#e2eeec !important; }
+[role="tab"] { display:flex !important; align-items:center; justify-content:center; padding:10px 18px !important; border:0 !important; border-radius:999px !important; color:#355b5b !important; }
+[role="tab"] p { font-size:.9rem !important; font-weight:600 !important; }
+[role="tab"][aria-selected="true"] { background:#194f50 !important; color:white !important; }
+[role="tab"][aria-selected="true"] p { color:white !important; }
+.metric-card { min-height:180px; box-sizing:border-box; padding:16px !important; }
+.metric-value { font-size:1.4rem !important; letter-spacing:-.025em; }
+.portal-hero { background-image:radial-gradient(rgba(31,98,100,.06) 1px, transparent 1px), linear-gradient(120deg,#e2f2ee,#fff 55%,#ece8f8) !important; background-size:16px 16px, auto !important; }
+div[data-testid="stColumn"]:nth-child(1) .metric-card { background:linear-gradient(145deg,#f0f8f6,#fff) !important; }
+div[data-testid="stColumn"]:nth-child(2) .metric-card { background:linear-gradient(145deg,#f1eefb,#fff) !important; }
+div[data-testid="stColumn"]:nth-child(3) .metric-card { background:linear-gradient(145deg,#fff3ed,#fff) !important; }
+div[data-testid="stColumn"]:nth-child(4) .metric-card { background:linear-gradient(145deg,#eef7f0,#fff) !important; }
 </style>
 """, unsafe_allow_html=True)
 
@@ -174,18 +227,11 @@ with st.sidebar:
 # -----------------------------------------------------------------------------
 # MAIN HEADER
 # -----------------------------------------------------------------------------
-st.title("📦 Stockout-Aware Retail Demand Forecasting")
-st.caption("End-to-End Latent Demand Recovery, Time-Series Machine Learning, and Supply Chain Inventory Planning")
+st.markdown('<div class="portal-hero"><div class="portal-eyebrow">RETAIL INTELLIGENCE / DEMAND PLANNING</div><h1>Stockout-aware retail demand forecasting</h1><p>When products run out, sales can hide real demand. Explore estimated missed demand, forecasts, and inventory scenarios.</p></div>', unsafe_allow_html=True)
 
 tabs = st.tabs([
-    "📊 Executive Demand Overview",
-    "📈 SKU Demand & 7-Day Forecast",
-    "🔬 Model Benchmarks & Metrics",
-    "💡 Business Insights & 'Now What?'",
-    "💼 Inventory Planning What-If Simulator",
-    "⚡ Category & Store SQL Intelligence",
-    "🏗️ Project Architecture & Methodology"
-])
+    "Overview", "Forecast", "Models", "Insights", "Planner", 
+    ])
 
 # =============================================================================
 # TAB 1: EXECUTIVE DEMAND OVERVIEW
@@ -194,6 +240,7 @@ with tabs[0]:
     rec_sum = artifacts["recovery_summary"]
     stk_sum = artifacts["stockout_stats"]
     roi_sum = artifacts["financial_roi"]
+    st.caption("Overview totals cover the dataset. Choose a store and product to explore their forecast and sidebar summary.")
 
     col1, col2, col3, col4 = st.columns(4)
     with col1:
@@ -201,7 +248,7 @@ with tabs[0]:
         <div class="metric-card">
             <div class="metric-label">Observed Sales Volume</div>
             <div class="metric-value">{rec_sum['total_observed_sales_units']:,.0f}</div>
-            <div class="metric-delta delta-warning">Censored Historical Sales</div>
+            <div class="metric-delta delta-warning">Recorded sales</div>
         </div>
         """, unsafe_allow_html=True)
     with col2:
@@ -231,17 +278,15 @@ with tabs[0]:
 
     # Core Concepts Callout
     st.markdown("""
-    <div style="background:#0f172a; border-left:4px solid #38bdf8; padding:12px 16px; border-radius:6px; margin: 12px 0;">
-        <span style="color:#38bdf8; font-weight:600;">Definition Clarity:</span>
-        <span style="color:#cbd5e1; font-size:0.9rem;">
-        <b>Observed Sales:</b> Point-of-sale volume recorded (truncated when out-of-stock). | 
-        <b>Estimated Latent Demand:</b> Unconstrained demand recovered using operating-hour diurnal rate scaling. | 
-        <b>Forecasted Demand:</b> Out-of-sample predictive model output for future horizons.
+    <div style="background:#fff; border:1px solid #e4e2e8; border-left:3px solid #8a5d43; padding:16px 20px; border-radius:16px; color:#514e59; font-size:0.9rem; line-height:1.6;"><span style="color:#8a5d43; font-weight:700;">Definitions: </span><span>
+                    <b>Observed Sales:</b> Units recorded as sold; sales stop when a product is unavailable. | 
+        <b>Estimated Latent Demand:</b> Estimated demand if products had stayed in stock, based on the daily sales pattern. | 
+        <b>Forecasted Demand:</b> A model estimate of demand in the coming days.
         </span>
     </div>
     """, unsafe_allow_html=True)
 
-    c1, c2 = st.columns([3, 2])
+    c1 = st.container()
     with c1:
         hours = [f"{h:02d}:00" for h in range(config.OPERATING_HOUR_START, config.OPERATING_HOUR_END)]
         profile = np.array(artifacts["diurnal_profile"]) * 100
@@ -257,7 +302,7 @@ with tabs[0]:
             hovertemplate="Hour %{x}: %{y:.2f}% of daily volume<extra></extra>"
         ))
         fig_profile.update_layout(
-            title="<b>Intraday Diurnal Sales Velocity (Fully In-Stock Days, 6am-10pm)</b>",
+            title="<b>When sales happen (Fully In-Stock Days, 6am-10pm)</b>",
             xaxis_title="Operating Hour",
             yaxis_title="Share of Daily Demand (%)",
             template="plotly_dark",
@@ -266,29 +311,38 @@ with tabs[0]:
         )
         st.plotly_chart(fig_profile, use_container_width=True)
 
-    with c2:
-        severity_labels = ["Fully In-Stock (0h)", "Mild Stockout (1-3h)", "Moderate Stockout (4-7h)", "Severe Stockout (8h+)"]
-        tot = stk_sum['total_store_product_days']
-        sev = stk_sum['severe_stockouts_count']
-        mild = int(tot * 0.16)
-        mod = int(tot * 0.11)
-        instock = tot - (sev + mild + mod)
+    # with c2:
+    #     severity_labels = ["Fully In-Stock (0h)", "Mild Stockout (1-3h)", "Moderate Stockout (4-7h)", "Severe Stockout (8h+)"]
+    #     tot = stk_sum['total_store_product_days']
+    #     sev = stk_sum['severe_stockouts_count']
+    #     mild = int(tot * 0.16)
+    #     mod = int(tot * 0.11)
+    #     instock = tot - (sev + mild + mod)
         
-        fig_pie = px.pie(
-            values=[instock, mild, mod, sev],
-            names=severity_labels,
-            color=severity_labels,
-            color_discrete_map={
-                "Fully In-Stock (0h)": "#10b981",
-                "Mild Stockout (1-3h)": "#fbbf24",
-                "Moderate Stockout (4-7h)": "#f97316",
-                "Severe Stockout (8h+)": "#ef4444"
-            },
-            hole=0.45,
-            title="<b>Daily Shelf Stockout Severity Breakdown</b>"
-        )
-        fig_pie.update_layout(template="plotly_dark", height=340, margin=dict(l=20, r=20, t=50, b=20))
-        st.plotly_chart(fig_pie, use_container_width=True)
+    #     fig_pie = px.pie(
+    #         values=[instock, mild, mod, sev],
+    #         names=severity_labels,
+    #         color=severity_labels,
+    #         color_discrete_map={
+    #             "Fully In-Stock (0h)": "#10b981",
+    #             "Mild Stockout (1-3h)": "#fbbf24",
+    #             "Moderate Stockout (4-7h)": "#f97316",
+    #             "Severe Stockout (8h+)": "#ef4444"
+    #         },
+    #         hole=0.45,
+    #         title="<b>Daily Shelf Stockout Severity Breakdown</b>"
+    #     )
+    #     fig_pie.update_layout(template="plotly_dark", height=340, margin=dict(l=20, r=20, t=50, b=20))
+    #     st.plotly_chart(fig_pie, use_container_width=True)
+    st.markdown("### How often products ran out")
+    st.caption("Each record is one product at one store on one day. Severe stockouts last 8 or more hours.")
+    total_days = stk_sum["total_store_product_days"]
+    stockout_days = stk_sum["stockout_days_count"]
+    severe_days = stk_sum["severe_stockouts_count"]
+    severity_fig = px.pie(values=[total_days - stockout_days, stockout_days - severe_days, severe_days], names=["In stock all day", "Out of stock under 8 hours", "Out of stock 8+ hours"], color_discrete_sequence=["#87b9a6", "#e7bc87", "#d9857b"], hole=0.48)
+    severity_fig.update_layout(template="plotly_white", height=380, margin=dict(l=20, r=20, t=20, b=20), legend=dict(orientation="h", y=-0.1))
+    severity_fig.update_traces(textinfo="percent", hovertemplate="%{label}<br>%{value:,.0f} store-product days<extra></extra>")
+    st.plotly_chart(severity_fig, use_container_width=True)
 
 # =============================================================================
 # TAB 2: SKU DEMAND & 7-DAY FORECAST
@@ -370,9 +424,8 @@ with tabs[1]:
             xaxis_title="Date",
             yaxis_title="Units",
             template="plotly_dark",
-            height=460,
-            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1)
-        )
+        height=560, legend=dict(orientation="h", yanchor="top", y=-0.16, xanchor="left", x=0, font=dict(size=10)), margin=dict(t=70, b=140)
+                        )
         st.plotly_chart(fig_ts, use_container_width=True)
 
         # 7-Day Demand Forecast Table
@@ -404,7 +457,7 @@ with tabs[2]:
     
     sub_table = eval_table[eval_table['Cohort'] == cohort_filter].copy()
 
-    c1, c2 = st.columns([3, 2])
+    c1, c2 = st.container(), st.container()
     with c1:
         st.dataframe(
             sub_table.style.highlight_min(subset=['WAPE', 'MAE', 'RMSE'], color='#065f46')
@@ -483,7 +536,7 @@ with tabs[4]:
 
     st.warning("⚠️ **Note**: Financial figures displayed below are **simulated, assumption-based estimates** derived by applying customizable unit economics to actual evaluation dataset quantities.")
 
-    c_params, c_sim = st.columns([1, 2])
+    c_params, c_sim = st.container(), st.container()
     with c_params:
         st.markdown("#### ⚙️ Financial Assumptions")
         sim_price = st.slider("Assumed Unit Selling Price ($)", min_value=1.0, max_value=20.0, value=float(config.DEFAULT_UNIT_PRICE), step=0.5)
@@ -540,226 +593,226 @@ with tabs[4]:
             - **Estimated Net Economic Value Created:** **`${scaled_net_profit:,.2f}`**
             """)
 
-# =============================================================================
-# TAB 6: CATEGORY & STORE SQL INTELLIGENCE
-# =============================================================================
-with tabs[5]:
-    st.markdown("### ⚡ Category & Store SQL Intelligence Reports")
-    st.caption("Pre-compiled analytical reports powered by in-memory DuckDB executing against 50,000 retail time-series records.")
+# # =============================================================================
+# # TAB 6: CATEGORY & STORE SQL INTELLIGENCE
+# # =============================================================================
+# with tabs[5]:
+#     st.markdown("### ⚡ Category & Store SQL Intelligence Reports")
+#     st.caption("Pre-compiled analytical reports powered by in-memory DuckDB executing against 50,000 retail time-series records.")
 
-    preset_queries = {
-        "🏆 1. Top SKUs by Estimated Lost Demand": {
-            "description": "Ranks products losing the highest volume due to stockout censoring using DENSE_RANK() and volume-weighted lost sales percentage.",
-            "sql": """SELECT 
-    product_id,
-    first_category_id,
-    ROUND(SUM(sale_amount), 2) AS observed_sales,
-    ROUND(SUM(recovered_demand), 2) AS estimated_latent_demand,
-    ROUND(SUM(lost_sales_units), 2) AS estimated_lost_demand_units,
-    ROUND(SUM(lost_sales_units) * 100.0 / NULLIF(SUM(recovered_demand), 0), 2) AS lost_demand_pct,
-    DENSE_RANK() OVER (ORDER BY SUM(lost_sales_units) DESC) AS lost_demand_rank
-FROM retail_demand_train
-GROUP BY product_id, first_category_id
-ORDER BY lost_demand_rank ASC
-LIMIT 10;""",
-            "chart_type": "bar",
-            "x": "product_id",
-            "y": "estimated_lost_demand_units",
-            "title": "Top 10 SKUs by Estimated Lost Demand Units"
-        },
+#     preset_queries = {
+#         "🏆 1. Top SKUs by Estimated Lost Demand": {
+#             "description": "Ranks products losing the highest volume due to stockout censoring using DENSE_RANK() and volume-weighted lost sales percentage.",
+#             "sql": """SELECT 
+#     product_id,
+#     first_category_id,
+#     ROUND(SUM(sale_amount), 2) AS observed_sales,
+#     ROUND(SUM(recovered_demand), 2) AS estimated_latent_demand,
+#     ROUND(SUM(lost_sales_units), 2) AS estimated_lost_demand_units,
+#     ROUND(SUM(lost_sales_units) * 100.0 / NULLIF(SUM(recovered_demand), 0), 2) AS lost_demand_pct,
+#     DENSE_RANK() OVER (ORDER BY SUM(lost_sales_units) DESC) AS lost_demand_rank
+# FROM retail_demand_train
+# GROUP BY product_id, first_category_id
+# ORDER BY lost_demand_rank ASC
+# LIMIT 10;""",
+#             "chart_type": "bar",
+#             "x": "product_id",
+#             "y": "estimated_lost_demand_units",
+#             "title": "Top 10 SKUs by Estimated Lost Demand Units"
+#         },
         
-        "🏬 2. Highest Stockout Stores (Store Fleet Severity)": {
-            "description": "Benchmarks store locations with the highest daily out-of-stock hours and severe stockout rates (≥8 hours).",
-            "sql": """SELECT 
-    store_id,
-    COUNT(*) AS total_sku_days,
-    COUNT(DISTINCT product_id) AS total_skus,
-    ROUND(AVG(stock_hour6_22_cnt), 2) AS avg_stockout_hours_per_day,
-    ROUND(SUM(CASE WHEN stock_hour6_22_cnt > 0 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS stockout_incidence_rate_pct,
-    ROUND(SUM(CASE WHEN stock_hour6_22_cnt >= 8 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS severe_stockout_rate_pct,
-    ROUND(SUM(lost_sales_units), 2) AS total_store_lost_demand_units,
-    DENSE_RANK() OVER (ORDER BY AVG(stock_hour6_22_cnt) DESC) AS stockout_severity_rank
-FROM retail_demand_train
-GROUP BY store_id
-ORDER BY stockout_severity_rank ASC;""",
-            "chart_type": "bar",
-            "x": "store_id",
-            "y": "avg_stockout_hours_per_day",
-            "title": "Average Daily Stockout Hours by Store"
-        },
+#         "🏬 2. Highest Stockout Stores (Store Fleet Severity)": {
+#             "description": "Benchmarks store locations with the highest daily out-of-stock hours and severe stockout rates (≥8 hours).",
+#             "sql": """SELECT 
+#     store_id,
+#     COUNT(*) AS total_sku_days,
+#     COUNT(DISTINCT product_id) AS total_skus,
+#     ROUND(AVG(stock_hour6_22_cnt), 2) AS avg_stockout_hours_per_day,
+#     ROUND(SUM(CASE WHEN stock_hour6_22_cnt > 0 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS stockout_incidence_rate_pct,
+#     ROUND(SUM(CASE WHEN stock_hour6_22_cnt >= 8 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS severe_stockout_rate_pct,
+#     ROUND(SUM(lost_sales_units), 2) AS total_store_lost_demand_units,
+#     DENSE_RANK() OVER (ORDER BY AVG(stock_hour6_22_cnt) DESC) AS stockout_severity_rank
+# FROM retail_demand_train
+# GROUP BY store_id
+# ORDER BY stockout_severity_rank ASC;""",
+#             "chart_type": "bar",
+#             "x": "store_id",
+#             "y": "avg_stockout_hours_per_day",
+#             "title": "Average Daily Stockout Hours by Store"
+#         },
 
-        "📦 3. Highest Stockout Categories (Category Vulnerability)": {
-            "description": "Identifies product categories suffering from chronic supply shortages and on-shelf availability degradation.",
-            "sql": """SELECT 
-    first_category_id,
-    COUNT(*) AS total_sku_days,
-    COUNT(DISTINCT product_id) AS active_products_count,
-    ROUND(SUM(sale_amount), 2) AS category_observed_sales,
-    ROUND(SUM(recovered_demand), 2) AS category_recovered_demand,
-    ROUND(SUM(lost_sales_units), 2) AS category_lost_demand,
-    ROUND(SUM(CASE WHEN stock_hour6_22_cnt > 0 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS category_stockout_rate_pct,
-    ROUND(AVG(active_capacity_ratio) * 100.0, 2) AS avg_on_shelf_availability_pct,
-    DENSE_RANK() OVER (ORDER BY SUM(lost_sales_units) DESC) AS category_risk_rank
-FROM retail_demand_train
-GROUP BY first_category_id
-ORDER BY category_risk_rank ASC;""",
-            "chart_type": "bar",
-            "x": "first_category_id",
-            "y": "category_lost_demand",
-            "title": "Category Lost Demand Volume"
-        },
+#         "📦 3. Highest Stockout Categories (Category Vulnerability)": {
+#             "description": "Identifies product categories suffering from chronic supply shortages and on-shelf availability degradation.",
+#             "sql": """SELECT 
+#     first_category_id,
+#     COUNT(*) AS total_sku_days,
+#     COUNT(DISTINCT product_id) AS active_products_count,
+#     ROUND(SUM(sale_amount), 2) AS category_observed_sales,
+#     ROUND(SUM(recovered_demand), 2) AS category_recovered_demand,
+#     ROUND(SUM(lost_sales_units), 2) AS category_lost_demand,
+#     ROUND(SUM(CASE WHEN stock_hour6_22_cnt > 0 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS category_stockout_rate_pct,
+#     ROUND(AVG(active_capacity_ratio) * 100.0, 2) AS avg_on_shelf_availability_pct,
+#     DENSE_RANK() OVER (ORDER BY SUM(lost_sales_units) DESC) AS category_risk_rank
+# FROM retail_demand_train
+# GROUP BY first_category_id
+# ORDER BY category_risk_rank ASC;""",
+#             "chart_type": "bar",
+#             "x": "first_category_id",
+#             "y": "category_lost_demand",
+#             "title": "Category Lost Demand Volume"
+#         },
 
-        "🚨 4. High-Demand Products with Frequent Stockouts (Critical Shortage Matrix)": {
-            "description": "Filters high-velocity SKUs that frequently stock out to prioritize emergency replenishment.",
-            "sql": """WITH product_metrics AS (
-    SELECT 
-        product_id,
-        first_category_id,
-        ROUND(AVG(recovered_demand), 2) AS avg_daily_latent_demand,
-        ROUND(SUM(sale_amount), 2) AS total_sales,
-        ROUND(SUM(lost_sales_units), 2) AS total_lost_demand,
-        ROUND(AVG(stock_hour6_22_cnt), 2) AS avg_stockout_hours,
-        ROUND(SUM(CASE WHEN stock_hour6_22_cnt > 0 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 1) AS stockout_frequency_pct
-    FROM retail_demand_train
-    GROUP BY product_id, first_category_id
-)
-SELECT 
-    product_id,
-    first_category_id,
-    avg_daily_latent_demand,
-    total_sales,
-    total_lost_demand,
-    stockout_frequency_pct,
-    avg_stockout_hours,
-    CASE 
-        WHEN avg_daily_latent_demand >= 1.5 AND stockout_frequency_pct >= 40.0 THEN 'High Priority: Critical Shortage'
-        WHEN avg_daily_latent_demand >= 1.0 AND stockout_frequency_pct >= 30.0 THEN 'Medium Priority: Frequent Stockout'
-        ELSE 'Normal Monitoring'
-    END AS replenishment_urgency_tier
-FROM product_metrics
-WHERE avg_daily_latent_demand >= 0.8 AND stockout_frequency_pct >= 25.0
-ORDER BY avg_daily_latent_demand DESC, stockout_frequency_pct DESC
-LIMIT 15;""",
-            "chart_type": "bar",
-            "x": "product_id",
-            "y": "avg_daily_latent_demand",
-            "title": "High-Demand Products Stockout Urgency"
-        },
+#         "🚨 4. High-Demand Products with Frequent Stockouts (Critical Shortage Matrix)": {
+#             "description": "Filters high-velocity SKUs that frequently stock out to prioritize emergency replenishment.",
+#             "sql": """WITH product_metrics AS (
+#     SELECT 
+#         product_id,
+#         first_category_id,
+#         ROUND(AVG(recovered_demand), 2) AS avg_daily_latent_demand,
+#         ROUND(SUM(sale_amount), 2) AS total_sales,
+#         ROUND(SUM(lost_sales_units), 2) AS total_lost_demand,
+#         ROUND(AVG(stock_hour6_22_cnt), 2) AS avg_stockout_hours,
+#         ROUND(SUM(CASE WHEN stock_hour6_22_cnt > 0 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 1) AS stockout_frequency_pct
+#     FROM retail_demand_train
+#     GROUP BY product_id, first_category_id
+# )
+# SELECT 
+#     product_id,
+#     first_category_id,
+#     avg_daily_latent_demand,
+#     total_sales,
+#     total_lost_demand,
+#     stockout_frequency_pct,
+#     avg_stockout_hours,
+#     CASE 
+#         WHEN avg_daily_latent_demand >= 1.5 AND stockout_frequency_pct >= 40.0 THEN 'High Priority: Critical Shortage'
+#         WHEN avg_daily_latent_demand >= 1.0 AND stockout_frequency_pct >= 30.0 THEN 'Medium Priority: Frequent Stockout'
+#         ELSE 'Normal Monitoring'
+#     END AS replenishment_urgency_tier
+# FROM product_metrics
+# WHERE avg_daily_latent_demand >= 0.8 AND stockout_frequency_pct >= 25.0
+# ORDER BY avg_daily_latent_demand DESC, stockout_frequency_pct DESC
+# LIMIT 15;""",
+#             "chart_type": "bar",
+#             "x": "product_id",
+#             "y": "avg_daily_latent_demand",
+#             "title": "High-Demand Products Stockout Urgency"
+#         },
 
-        "💰 5. Highest Stockout Estimated Revenue Impact": {
-            "description": "Translates uncaptured physical demand units into simulated dollar revenue and gross margin impact.",
-            "sql": """WITH sku_financial_impact AS (
-    SELECT 
-        product_id,
-        first_category_id,
-        ROUND(SUM(sale_amount), 2) AS observed_sales_units,
-        ROUND(SUM(recovered_demand), 2) AS recovered_demand_units,
-        ROUND(SUM(lost_sales_units), 2) AS lost_demand_units,
-        ROUND(SUM(lost_sales_units) * 4.50, 2) AS estimated_lost_gross_revenue_dollars,
-        ROUND(SUM(lost_sales_units) * 4.50 * 0.35, 2) AS estimated_lost_gross_margin_dollars
-    FROM retail_demand_train
-    GROUP BY product_id, first_category_id
-)
-SELECT 
-    product_id,
-    first_category_id,
-    observed_sales_units,
-    recovered_demand_units,
-    lost_demand_units,
-    estimated_lost_gross_revenue_dollars,
-    estimated_lost_gross_margin_dollars,
-    DENSE_RANK() OVER (ORDER BY estimated_lost_gross_revenue_dollars DESC) AS revenue_impact_rank
-FROM sku_financial_impact
-ORDER BY revenue_impact_rank ASC
-LIMIT 10;""",
-            "chart_type": "bar",
-            "x": "product_id",
-            "y": "estimated_lost_gross_revenue_dollars",
-            "title": "Top SKUs by Estimated Lost Gross Revenue ($)"
-        }
-    }
+#         "💰 5. Highest Stockout Estimated Revenue Impact": {
+#             "description": "Translates uncaptured physical demand units into simulated dollar revenue and gross margin impact.",
+#             "sql": """WITH sku_financial_impact AS (
+#     SELECT 
+#         product_id,
+#         first_category_id,
+#         ROUND(SUM(sale_amount), 2) AS observed_sales_units,
+#         ROUND(SUM(recovered_demand), 2) AS recovered_demand_units,
+#         ROUND(SUM(lost_sales_units), 2) AS lost_demand_units,
+#         ROUND(SUM(lost_sales_units) * 4.50, 2) AS estimated_lost_gross_revenue_dollars,
+#         ROUND(SUM(lost_sales_units) * 4.50 * 0.35, 2) AS estimated_lost_gross_margin_dollars
+#     FROM retail_demand_train
+#     GROUP BY product_id, first_category_id
+# )
+# SELECT 
+#     product_id,
+#     first_category_id,
+#     observed_sales_units,
+#     recovered_demand_units,
+#     lost_demand_units,
+#     estimated_lost_gross_revenue_dollars,
+#     estimated_lost_gross_margin_dollars,
+#     DENSE_RANK() OVER (ORDER BY estimated_lost_gross_revenue_dollars DESC) AS revenue_impact_rank
+# FROM sku_financial_impact
+# ORDER BY revenue_impact_rank ASC
+# LIMIT 10;""",
+#             "chart_type": "bar",
+#             "x": "product_id",
+#             "y": "estimated_lost_gross_revenue_dollars",
+#             "title": "Top SKUs by Estimated Lost Gross Revenue ($)"
+#         }
+#     }
 
-    selected_report_name = st.selectbox("Select Operational Report:", list(preset_queries.keys()))
-    report_meta = preset_queries[selected_report_name]
+#     selected_report_name = st.selectbox("Select Operational Report:", list(preset_queries.keys()))
+#     report_meta = preset_queries[selected_report_name]
 
-    st.info(f"💡 **Business Objective**: {report_meta['description']}")
+#     st.info(f"💡 **Business Objective**: {report_meta['description']}")
 
-    try:
-        report_df = db_conn.execute(report_meta["sql"]).fetchdf()
+#     try:
+#         report_df = db_conn.execute(report_meta["sql"]).fetchdf()
         
-        c_table, c_chart = st.columns([3, 2])
-        with c_table:
-            st.dataframe(report_df, use_container_width=True)
-            csv_data = report_df.to_csv(index=False).encode('utf-8')
-            st.download_button("📥 Export Report as CSV", data=csv_data, file_name="retail_intelligence_report.csv", mime="text/csv")
+#         c_table, c_chart = st.columns([3, 2])
+#         with c_table:
+#             st.dataframe(report_df, use_container_width=True)
+#             csv_data = report_df.to_csv(index=False).encode('utf-8')
+#             st.download_button("📥 Export Report as CSV", data=csv_data, file_name="retail_intelligence_report.csv", mime="text/csv")
         
-        with c_chart:
-            fig_report = px.bar(
-                report_df.head(10),
-                x=report_meta["x"],
-                y=report_meta["y"],
-                title=f"<b>{report_meta['title']}</b>",
-                color=report_meta["y"],
-                color_continuous_scale="Viridis",
-                template="plotly_dark"
-            )
-            fig_report.update_layout(height=320, margin=dict(l=20, r=20, t=50, b=20))
-            st.plotly_chart(fig_report, use_container_width=True)
+#         with c_chart:
+#             fig_report = px.bar(
+#                 report_df.head(10),
+#                 x=report_meta["x"],
+#                 y=report_meta["y"],
+#                 title=f"<b>{report_meta['title']}</b>",
+#                 color=report_meta["y"],
+#                 color_continuous_scale="Viridis",
+#                 template="plotly_dark"
+#             )
+#             fig_report.update_layout(height=320, margin=dict(l=20, r=20, t=50, b=20))
+#             st.plotly_chart(fig_report, use_container_width=True)
 
-        with st.expander("🔍 View Underlying DuckDB SQL Query"):
-            st.code(report_meta["sql"], language="sql")
+#         with st.expander("🔍 View Underlying DuckDB SQL Query"):
+#             st.code(report_meta["sql"], language="sql")
 
-    except Exception as e:
-        st.error(f"Error executing report query: {e}")
+#     except Exception as e:
+#         st.error(f"Error executing report query: {e}")
 
-# =============================================================================
-# TAB 7: PROJECT ARCHITECTURE & METHODOLOGY
-# =============================================================================
-with tabs[6]:
-    st.markdown("### 🏗️ Project Architecture & Technical Pipeline")
-    st.caption("A structured 8-stage data science workflow: from raw time series to actionable supply chain insights.")
+# # =============================================================================
+# # TAB 7: PROJECT ARCHITECTURE & METHODOLOGY
+# # =============================================================================
+# with tabs[6]:
+#     st.markdown("### 🏗️ Project Architecture & Technical Pipeline")
+#     st.caption("A structured 8-stage data science workflow: from raw time series to actionable supply chain insights.")
 
-    st.markdown("""
-    ```
-    ┌───────────────────────────┐
-    │ 1. Raw Data Ingestion     │ -> FreshRetailNet-50K (50,000 store-product time series, 97 days)
-    └─────────────┬─────────────┘
-                  ▼
-    ┌───────────────────────────┐
-    │ 2. Exploratory Data (EDA) │ -> Diurnal curves, stockout rate (45.4%), severe stockouts (17.9%)
-    └─────────────┬─────────────┘
-                  ▼
-    ┌───────────────────────────┐
-    │ 3. Stockout Detection     │ -> Hourly operating mask (6am-10pm), active capacity ratio calculation
-    └─────────────┬─────────────┘
-                  ▼
-    ┌───────────────────────────┐
-    │ 4. Latent Demand Recovery │ -> Diurnal profile rate scaling: D_hat = Y_instock / Active_Capacity
-    └─────────────┬─────────────┘
-                  ▼
-    ┌───────────────────────────┐
-    │ 5. Feature Engineering    │ -> Direct multi-step lags (t-7 to t-28), rolling stats, weather, promos
-    └─────────────┬─────────────┘
-                  ▼
-    ┌───────────────────────────┐
-    │ 6. Predictive Forecasting │ -> HistGradientBoosting (GBDT), Ridge Linear, Seasonal Naive baselines
-    └─────────────┬─────────────┘
-                  ▼
-    ┌───────────────────────────┐
-    │ 7. Model Evaluation       │ -> Evaluated strictly on ground truth in-stock test days (WAPE, Bias, RMSE)
-    └─────────────┬─────────────┘
-                  ▼
-    ┌───────────────────────────┐
-    │ 8. Business Insights      │ -> What-if inventory simulation, lost margin recovery, replenishment rules
-    └───────────────────────────┘
-    ```
-    """)
+#     st.markdown("""
+#     ```
+#     ┌───────────────────────────┐
+#     │ 1. Raw Data Ingestion     │ -> FreshRetailNet-50K (50,000 store-product time series, 97 days)
+#     └─────────────┬─────────────┘
+#                   ▼
+#     ┌───────────────────────────┐
+#     │ 2. Exploratory Data (EDA) │ -> Diurnal curves, stockout rate (45.4%), severe stockouts (17.9%)
+#     └─────────────┬─────────────┘
+#                   ▼
+#     ┌───────────────────────────┐
+#     │ 3. Stockout Detection     │ -> Hourly operating mask (6am-10pm), active capacity ratio calculation
+#     └─────────────┬─────────────┘
+#                   ▼
+#     ┌───────────────────────────┐
+#     │ 4. Latent Demand Recovery │ -> Diurnal profile rate scaling: D_hat = Y_instock / Active_Capacity
+#     └─────────────┬─────────────┘
+#                   ▼
+#     ┌───────────────────────────┐
+#     │ 5. Feature Engineering    │ -> Direct multi-step lags (t-7 to t-28), rolling stats, weather, promos
+#     └─────────────┬─────────────┘
+#                   ▼
+#     ┌───────────────────────────┐
+#     │ 6. Predictive Forecasting │ -> HistGradientBoosting (GBDT), Ridge Linear, Seasonal Naive baselines
+#     └─────────────┬─────────────┘
+#                   ▼
+#     ┌───────────────────────────┐
+#     │ 7. Model Evaluation       │ -> Evaluated strictly on ground truth in-stock test days (WAPE, Bias, RMSE)
+#     └─────────────┬─────────────┘
+#                   ▼
+#     ┌───────────────────────────┐
+#     │ 8. Business Insights      │ -> What-if inventory simulation, lost margin recovery, replenishment rules
+#     └───────────────────────────┘
+#     ```
+#     """)
 
-    st.markdown("#### 📐 Mathematical Unbiasing Formulation")
-    st.latex(r"""
-    \hat{D}_t = \begin{cases} 
-    Y_t & \text{if fully in-stock } (\alpha_t = 1.0) \\ 
-    \frac{Y_{t, \text{in-stock}}}{\max(\alpha_t, 0.15)} & \text{if partial stockout } (\alpha_t \ge 0.15) \\ 
-    \max(Y_t, \bar{D}_{\text{SKU, DOW, promo}}) & \text{if severe / full-day stockout } (\alpha_t < 0.15) 
-    \end{cases}
-    """)
+#     st.markdown("#### 📐 Mathematical Unbiasing Formulation")
+#     st.latex(r"""
+#     \hat{D}_t = \begin{cases} 
+#     Y_t & \text{if fully in-stock } (\alpha_t = 1.0) \\ 
+#     \frac{Y_{t, \text{in-stock}}}{\max(\alpha_t, 0.15)} & \text{if partial stockout } (\alpha_t \ge 0.15) \\ 
+#     \max(Y_t, \bar{D}_{\text{SKU, DOW, promo}}) & \text{if severe / full-day stockout } (\alpha_t < 0.15) 
+#     \end{cases}
+#     """)

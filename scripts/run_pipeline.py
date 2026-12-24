@@ -54,12 +54,15 @@ def run_pipeline(n_series: int = 500, use_cache: bool = True):
     print(f"   -> Total Observed Sales:  {recovery_summary['total_observed_sales_units']:,} units")
     print(f"   -> Total Recovered Demand: {recovery_summary['total_recovered_demand_units']:,} units")
     print(f"   -> Latent Demand Undercount: {recovery_summary['demand_undercount_pct']}% lost to stockouts")
-
+    # Release raw hourly arrays after recovery; the cached raw data remains intact.
+    del train_df, eval_df
+    for frame in (train_recovered, eval_recovered):
+        frame.drop(columns=['hours_sale', 'hours_stock_status'], inplace=True)
     # 4. Feature Engineering
     print("\n[STEP 4/6] Engineering Time-Series Features (Lags, Rolling Stats, Exogenous)...")
     train_feat, eval_feat, sale_cols, demand_cols = build_time_series_features(train_recovered, eval_recovered)
     print(f"   -> Generated {len(sale_cols)} input features across {len(train_feat):,} training records.")
-
+    del train_recovered, eval_recovered, frame
     # 5. Model Training
     print("\n[STEP 5/6] Training Demand Forecasting Models...")
     
