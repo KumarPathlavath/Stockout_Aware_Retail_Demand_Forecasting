@@ -172,3 +172,6 @@ cython_debug/
 .pypirc
 
 save/
+
+# Reconstructed from the checked-in full-run parts
+/artifacts/train_processed.parquet

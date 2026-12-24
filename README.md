@@ -2,7 +2,8 @@
 ### End-to-End Latent Demand Recovery, Time-Series Machine Learning, and Inventory Planning
 *Built with Python, Scikit-Learn, Pandas, DuckDB, Plotly, and Streamlit using the real-world **FreshRetailNet-50K** dataset.*
 
-> **Dashboard scope:** The redesigned dashboard has five views: Overview, Forecast, Models, Insights and Planner. The checked-in artifacts use the 500-series sample; the local 50,000-series full-run results are not included.
+> **Dashboard scope:** The redesigned dashboard uses the included 50,000-series run. The processed training artifact is stored in three parts to respect GitHub's file-size limit. After cloning on macOS/Linux, reconstruct it from the repository root before launching: `cat artifacts/train_processed.parquet.part-* > artifacts/train_processed.parquet`.
+> **Metrics note:** The numerical examples below describe an earlier run and may differ from the included full-run results. For current metrics, see `artifacts/evaluation_metrics.json` and the dashboard.
 
 ---
 
@@ -162,14 +163,14 @@ pip install -r requirements.txt
 
 ### 2. Run the End-to-End Pipeline
 ```bash
-# Executes data loading, latent demand recovery, feature engineering, model training, evaluation, and saves artifacts in ~1.6 seconds
-python3 scripts/run_pipeline.py --n_series 500
+# Recomputes full-run artifacts; this may take time and replace existing results.
+python3 scripts/run_pipeline.py --n_series 50000
 ```
 
 ### 3. Run Exploratory Data Analysis (EDA)
 ```bash
 # Generates dataset metrics and exports visualization charts to artifacts/
-python3 scripts/run_eda.py
+python3 -c 'from scripts.run_eda import run_eda; run_eda(n_series=50000)'
 ```
 
 ### 4. Launch the Streamlit Web Application
